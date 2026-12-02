@@ -1,6 +1,8 @@
 # 🛡️ FraudLens AI
 ### Explainable Transaction Risk Intelligence
 
+🚀 **Live Demo:** https://fraudlens-ai-demo.streamlit.app/
+
 FraudLens AI is a machine-learning-based transaction risk analysis application built using Python and Streamlit. It analyzes financial transactions and identifies potentially suspicious activity for further investigation.
 
 ## Features
