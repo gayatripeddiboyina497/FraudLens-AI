@@ -56,6 +56,21 @@ python -m streamlit run app.py
 
 The application generates model-based risk predictions. A flagged transaction is not confirmation of fraud; it requires further investigation.
 
+### Dataset
+
+This project uses the **Credit Card Transactions Fraud Detection** dataset from Kaggle by Kartik Shenoy.
+
+**Dataset source:** https://www.kaggle.com/datasets/kartik2112/fraud-detection
+
+To reproduce the notebook analysis:
+
+1. Download the dataset from Kaggle.
+2. Extract the files `fraudTrain.csv` and `fraudTest.csv`.
+3. Place them in the `data/raw/` folder.
+4. Run the Jupyter Notebook.
+
+**Note:** The original dataset files are not included in this repository because of their large file sizes.
+
 ## Author
 
 Gayatri Naga Malleswari Peddiboyina
